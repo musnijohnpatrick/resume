@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>John Patrick Y. Musni - Resume</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #3e3d3d;
+      color: #333;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+    .left-column, .right-column {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .left-column {
+      flex: 1;
+      max-width: 30%;
+    }
+    .right-column {
+      flex: 2;
+    }
+    .profile-pic {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 10px 0;
+      font-size: 24px;
+      color: #004d4d;
+    }
+    h2 {
+      margin-top: 20px;
+      font-size: 20px;
+      border-bottom: 2px solid #ffcc00;
+      padding-bottom: 5px;
+      color: #ffcc00;
+    }
+    .info p {
+      margin: 5px 0;
+    }
+    .skill-bar {
+      background: #ddd;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+    .skill-bar-fill {
+      background: #ffcc00;
+      color: #0a0a0a;
+      padding: 4px;
+      border-radius: 5px;
+      text-align: center;
+    }
+    .section {
+      margin-bottom: 20px;
+    }
+    .section h3 {
+      margin-bottom: 5px;
+      color: #333;
+    }
+    .section p {
+      margin-bottom: 10px;
+    }
+    hr {
+      border: 0;
+      height: 1px;
+      background: #ccc;
+      margin: 20px 0;
+    }
+
+     button {
+      padding: 10px 20px;
+      background: #ffcc00;
+      color: rgb(0, 0, 0);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005f6b;
+    }
+  </style>
+</head>
+
+
+<body>
+
+<div class="container">
+
+  <!-- Left Column -->
+  <div class="left-column">
+    <img src="2x2.jpg" alt="Picture" class="profile-pic">
+    <h1>John Patrick Y. Musni</h1>
+    <p><strong>IT Student | Aspiring IT Professional</strong></p>
+
+    <div class="info">
+      <p>📍 Concepcion, Tarlac, PH</p>
+      <p>✉️ musnipatrickyandoc@gmail.com</p>
+      <p>📞 0907-850-1107</p>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skill">
+      <p>HTML</p>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:55%;">55%</div></div>
+      <p>CSS</p>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:55%;">55%</div></div>
+      <p>Java</p>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:50%;">50%</div></div>
+      <p>Visual Basic</p>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:70%;">80%</div></div>
+      <p>Photography</p>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:85%;">85%</div></div>
+      <p>Team Collaboration</p>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:100%;">100%</div></div>
+    </div>
+  </div>
+
+  <!-- Right Column -->
+  <div class="right-column">
+    
+    <div class="section">
+      <h2>About Me</h2>
+      <p>Hello! I'm John Patrick Y. Musni, a passionate Information Technology student currently in my third year at Dominican College of Tarlac. I'm enthusiastic about learning different technologies and continuously expanding my skills through real-world projects.</p>
+      <p>I created this space to document my journey and showcase what I'm learning and building. Every project is an opportunity to explore, grow, and contribute meaningfully to the tech world.</p>
+    </div>
+
+    <div class="section">
+      <h2> Projects or Experience</h2>
+      <h3>Barangay Dela Cruz Health Center Web Management System</h3>
+      <p><strong>Academic Project</strong></p>
+      <p>A system for managing patient appointments, medical records, and inventory using web technologies like HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+
+      <h3>Dominican College of Tarlac, Inc.</h3>
+      <p>Bachelor of Science in Information Technology<br>2023 – Present</p>
+      <hr>
+
+      <h3>Benigno S. Aquino National High School</h3>
+      <p>Senior High School (2021 – 2023)<br>Junior High School (2017 – 2021)</p>
+      <hr>
+
+      <h3>Jefmin Elementary School</h3>
+      <p>2011 – 2017</p>
+    </div>
+
+
+     <div class="section">
+    <h2>📞 Contact Me</h2>
+    <form>
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your email">
+      
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Your message..."></textarea>
+      
+      <button type="submit">Send</button>
+    </form>
+
+    
+  </div>
+
+   <div class="section">
+    <h2>💬 Comment Section</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your name">
+      
+      <label for="comment">Comment:</label>
+      <textarea id="comment"  placeholder="Write your comment..."></textarea>
+      
+      <button  type="submit">Submit</button>
+    </form>
+  </div>
+
+
+  </div>
+
+</div>
+
+</body>
+</html>
